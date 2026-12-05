@@ -6,7 +6,7 @@ Module {
     base_url: 'src'
 	dependencies: []
     dev_dependencies: [
-        'khalyomede.faker'
+        'khalyomede.faker',
         'khalyomede.expect'
     ]
 }
